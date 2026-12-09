@@ -42,7 +42,7 @@ text{font-family:'Manrope',ui-sans-serif,system-ui,sans-serif;fill:#ede6db}
 <rect x="1.5" y="1.5" width="877" height="209" rx="18" fill="#262626" stroke="#383733" stroke-width="1"/>
 <text class="dsp an-rise" x="48" y="46" font-size="22" fill="#ede6db">TODOS LOS D&#205;AS, <tspan fill="#ed6a5b">EN ROJO</tspan></text>
 <text class="mono wide an-rise" style="animation-delay:60ms" x="832" y="44" font-size="10" text-anchor="end" fill="#b9b2a8">Se redibuja a diario</text>
-<text class="an-rise" style="animation-delay:80ms" x="48" y="68" font-size="12.5" fill="#b9b2a8"><tspan font-weight="600" fill="#ede6db">159</tspan> contribuciones · 23 días activos · pico 41 el 20 nov</text>
+<text class="an-rise" style="animation-delay:80ms" x="48" y="68" font-size="12.5" fill="#b9b2a8"><tspan font-weight="600" fill="#ede6db">178</tspan> contribuciones · 25 días activos · pico 41 el 20 nov</text>
 <rect class="an-pop" style="animation-delay:780ms" x="48" y="80" width="11" height="11" rx="2.5" fill="#33312d"/>
 <rect class="an-pop" style="animation-delay:787ms" x="48" y="94" width="11" height="11" rx="2.5" fill="#33312d"/>
 <rect class="an-pop" style="animation-delay:794ms" x="48" y="108" width="11" height="11" rx="2.5" fill="#33312d"/>
@@ -410,6 +410,7 @@ text{font-family:'Manrope',ui-sans-serif,system-ui,sans-serif;fill:#ede6db}
 <rect class="an-pop" style="animation-delay:1508ms" x="776" y="80" width="11" height="11" rx="2.5" fill="none" stroke="#383733" stroke-width="1"/>
 <rect class="an-pop" style="animation-delay:1515ms" x="776" y="94" width="11" height="11" rx="2.5" fill="none" stroke="#383733" stroke-width="1"/>
 <rect class="an-pop" style="animation-delay:1522ms" x="776" y="108" width="11" height="11" rx="2.5" fill="none" stroke="#383733" stroke-width="1"/>
+<rect class="an-pop" style="animation-delay:1529ms" x="776" y="122" width="11" height="11" rx="2.5" fill="none" stroke="#383733" stroke-width="1"/>
 <text class="an-rise mu" style="animation-delay:1380ms" x="48" y="198" font-size="10.5" fill="#b9b2a8">Menos</text>
 <rect class="an-pop" style="animation-delay:1420ms" x="88" y="188" width="11" height="11" rx="2.5" fill="#33312d"/>
 <rect class="an-pop" style="animation-delay:1460ms" x="104" y="188" width="11" height="11" rx="2.5" fill="#4a2f2b"/>
