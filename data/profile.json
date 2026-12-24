@@ -5,30 +5,72 @@
   "about": "Conecto la ingeniería de sistemas con la inteligencia artificial aplicada —LLMs, agentes y RAG— para construir sistemas claros, seguros y escalables.",
   "location": "Santa Marta, Colombia",
   "available": true,
-  "portrait": "https://avatars.githubusercontent.com/u/51975538?v=4&size=220",
   "theme": {
-    "paper": "#1c1c1c",
-    "paperRaised": "#262626",
-    "ink": "#ede6db",
-    "inkMuted": "#b9b2a8",
-    "line": "#383733",
+    "paper": "#050507",
+    "paperRaised": "#0d0d13",
+    "ink": "#f5f0ea",
+    "inkMuted": "#b9b1a7",
+    "dim": "#9a9388",
+    "line": "#22232b",
     "accent": "#ed6a5b",
+    "accentLight": "#ffb9a4",
     "accentSoft": "#402825",
-    "warn": "#ffa000",
-    "ok": "#539e43"
+    "cyan": "#7dd3fc",
+    "ok": "#7ee2a0"
   },
+  "facts": [
+    {
+      "label": "Base",
+      "value": "Santa Marta, Colombia"
+    },
+    {
+      "label": "Estado",
+      "value": "Disponible · remoto / híbrido / presencial"
+    },
+    {
+      "label": "Foco",
+      "value": "IA aplicada · producto · sistemas"
+    }
+  ],
+  "signals": {
+    "systems": 7,
+    "repos": 28,
+    "githubSince": 2019
+  },
+  "orbit": [
+    {
+      "label": "SGDI",
+      "note": "demo",
+      "tone": "coral"
+    },
+    {
+      "label": "taller.by",
+      "note": "demo",
+      "tone": "cyan"
+    },
+    {
+      "label": "ClearLedger",
+      "note": "repo",
+      "tone": "coral"
+    },
+    {
+      "label": "MyCV",
+      "note": "repo",
+      "tone": "cyan"
+    }
+  ],
   "tiles": [
     {
-      "label": "PORTAFOLIO",
+      "label": "VER PORTAFOLIO",
       "caption": "Web personal",
       "stat": "En producción",
       "href": "https://portafolio-psi-five-95.vercel.app"
     },
     {
-      "label": "TALLER.BY",
-      "caption": "Productividad · música · IA",
-      "stat": "En desarrollo",
-      "href": "https://taller-by.vercel.app"
+      "label": "GITHUB",
+      "caption": "Código y repositorios",
+      "stat": "28 repos públicos",
+      "href": "https://github.com/eduardomendozavillar"
     },
     {
       "label": "LINKEDIN",
@@ -37,59 +79,171 @@
       "href": "https://www.linkedin.com/in/eduardo-mendoza-ing-sistemas"
     }
   ],
-  "repos": [
+  "systems": [
     {
-      "name": "portafolio",
-      "title": "Portafolio personal",
-      "description": "Portafolio orientado a reclutadores: Next.js, TypeScript, Tailwind y Firebase/Firestore, desplegado en Vercel.",
-      "status": "En producción",
-      "language": "JavaScript",
-      "langColor": "#f1e05a",
-      "topics": [
-        "Next.js",
+      "slug": "sgdi",
+      "kicker": "Sistema institucional",
+      "title": "SGDI — Ventanilla Única de Radicación",
+      "tag": "Demo pública",
+      "tagKind": "live",
+      "description": "Gestión documental para el Hospital Universitario Julio Méndez Barreneche: radicado con número RAD, bandeja por vencimientos, trazabilidad por expediente y portal ciudadano con design system gubernamental accesible WCAG AA.",
+      "stats": [
+        {
+          "value": "26",
+          "label": "migraciones"
+        },
+        {
+          "value": "1.254",
+          "label": "pruebas"
+        },
+        {
+          "value": "04",
+          "label": "roles"
+        }
+      ],
+      "chips": [
+        "Next.js 16",
         "TypeScript",
-        "Firebase"
-      ],
-      "href": "https://github.com/eduardomendozavillar/portafolio",
-      "demo": "https://portafolio-psi-five-95.vercel.app"
-    },
-    {
-      "name": "hujmb-jb",
-      "title": "SGDI · Ventanilla Única de Radicación",
-      "description": "Gestión documental institucional (radicación, bandeja y trazabilidad) para el Hospital Universitario Julio Méndez Barreneche.",
-      "status": "En desarrollo",
-      "language": "HTML",
-      "langColor": "#e34c26",
-      "topics": [
-        "Next.js",
         "Auth.js",
-        "Prisma"
+        "Prisma",
+        "PostgreSQL"
       ],
-      "href": "https://github.com/eduardomendozavillar/hujmb-jb"
+      "href": "https://sgdi-mvp.vercel.app",
+      "linkLabel": "Ver demo"
     },
     {
-      "name": "taller.by",
+      "slug": "taller-by",
+      "kicker": "IA + música",
       "title": "taller.by",
-      "description": "Productividad personal y composición musical avanzada: Express, PostgreSQL y capa de IA con Gemini.",
-      "status": "En desarrollo",
-      "language": "TypeScript",
-      "langColor": "#3178c6",
-      "topics": [
+      "tag": "Demo",
+      "tagKind": "live",
+      "description": "Productividad y composición musical asistida por IA: el compositor describe lo que quiere escribir y la app genera la pieza.",
+      "chips": [
         "React",
+        "Vite",
         "Express",
-        "Gemini"
+        "PostgreSQL",
+        "Gemini API"
       ],
-      "href": "https://github.com/eduardomendozavillar/taller.by",
-      "demo": "https://taller-by.vercel.app"
+      "href": "https://taller-by.vercel.app",
+      "linkLabel": "Abrir demo"
+    },
+    {
+      "slug": "clearledger",
+      "kicker": "Finanzas personales",
+      "title": "ClearLedger",
+      "tag": "Repo público",
+      "tagKind": "pub",
+      "description": "Control de gastos personales en COP. PWA local-first con arquitectura hexagonal, Firestore opcional y respaldo en localStorage, gráfico SVG y hoja inferior móvil.",
+      "chips": [
+        "TypeScript",
+        "Vite",
+        "Tailwind v4",
+        "Firestore"
+      ],
+      "href": "https://github.com/eduardomendozavillar/clearledger",
+      "linkLabel": "Ver repositorio"
+    },
+    {
+      "slug": "mycv",
+      "kicker": "Herramienta local",
+      "title": "MyCV — estudio de hoja de vida",
+      "tag": "Repo público",
+      "tagKind": "pub",
+      "description": "Editor con vista previa A4 en vivo, perfiles múltiples, 8 temas con guard WCAG AA, plantillas Clásica / Dos columnas / ATS, cartas con OCR local y generación que solo afirma requisitos con evidencia. Exporta PDF real con Puppeteer.",
+      "stats": [
+        {
+          "value": "8",
+          "label": "temas AA"
+        },
+        {
+          "value": "3",
+          "label": "plantillas"
+        },
+        {
+          "value": "4",
+          "label": "CV por rol"
+        }
+      ],
+      "chips": [
+        "Next.js 16",
+        "TypeScript",
+        "Tailwind v4",
+        "Puppeteer"
+      ],
+      "href": "https://github.com/eduardomendozavillar/mycv",
+      "linkLabel": "Ver repositorio"
     }
   ],
-  "site": "portafolio-psi-five-95.vercel.app",
-  "terminal": {
-    "title": "eduardo@portfolio:~",
-    "cmd": "whoami",
-    "output": [
-      "Eduardo Mendoza Villar —",
-      "Full-Stack · IA aplicada"
-    ]
-  }
+  "constellation": [
+    {
+      "name": "ACA1",
+      "detail": "clasificación de documentos con LLMs"
+    },
+    {
+      "name": "Optimizador de Excel",
+      "detail": "inventario de activos · ronda anual"
+    },
+    {
+      "name": "Portafolio personal",
+      "detail": "web bilingüe ES/EN · WCAG AA"
+    },
+    {
+      "name": "TH.RECLUTAMIENTO",
+      "detail": "+60 estudiantes y +200 documentos desde 2022"
+    },
+    {
+      "name": "Recorder",
+      "detail": "Rust + JavaFX · en el laboratorio"
+    }
+  ],
+  "stack": [
+    {
+      "title": "Lenguajes",
+      "items": [
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "SQL",
+        "Java"
+      ]
+    },
+    {
+      "title": "Web y datos",
+      "items": [
+        "Next.js",
+        "React",
+        "Tailwind",
+        "Node.js",
+        "Express",
+        "Fastify",
+        "FastAPI",
+        "PostgreSQL",
+        "Prisma",
+        "Auth.js",
+        "Firebase/Firestore"
+      ]
+    },
+    {
+      "title": "IA aplicada",
+      "items": [
+        "LLMs locales y en la nube",
+        "arquitecturas RAG",
+        "orquestación de agentes",
+        "Gemini API",
+        "tiktoken"
+      ]
+    },
+    {
+      "title": "Calidad",
+      "items": [
+        "Vitest",
+        "pruebas E2E",
+        "WCAG AA",
+        "revisión con evidencia",
+        "performance medida",
+        "WebGL / three.js"
+      ]
+    }
+  ]
 }
