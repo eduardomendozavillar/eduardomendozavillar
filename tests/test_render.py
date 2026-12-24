@@ -168,3 +168,41 @@ def test_content_pins():
 
     for pin in ("Lenguajes", "Web y datos", "IA aplicada", "Calidad"):
         assert pin in cards["stack.svg"], f"stack.svg missing {pin}"
+
+
+def test_readme_cv_blocks():
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+
+    # índice 01–07 en Markdown con estado y links reales
+    for name in ("ClearLedger", "ACA1", "Optimizador de Excel", "SGDI", "taller.by",
+                 "Portafolio personal", "TH.RECLUTAMIENTO"):
+        assert f"**{name}**" in readme, f"index row missing: {name}"
+    for href in (
+        "https://github.com/eduardomendozavillar/clearledger",
+        "https://sgdi-mvp.vercel.app",
+        "https://taller-by.vercel.app",
+        "https://portafolio-psi-five-95.vercel.app",
+    ):
+        assert href in readme, f"index link missing: {href}"
+    for tag in ("Repo público", "Demo ↗", "Práctica CUN", "Privado", "Producción desde 2022"):
+        assert tag in readme, f"status tag missing: {tag}"
+
+    # señales con números verificables
+    for signal in ("28 repos públicos", "desde 2019", "7 sistemas en el portafolio",
+                   "26 migraciones", "1.254 pruebas en SGDI", "36 pruebas en ClearLedger",
+                   "+60 estudiantes", "+200 documentos"):
+        assert signal in readme, f"signal missing: {signal}"
+
+    # posicionamiento, trayectoria, CV e idiomas
+    assert "**Ahora mismo**" in readme
+    for pin in ("## Trayectoria", "Corporación Unificada Nacional de Educación Superior",
+                "Hospital Universitario Julio Méndez Barreneche", "apoyo administrativo",
+                "español nativo", "inglés B1"):
+        assert pin in readme, f"trajectory missing: {pin}"
+    for pdf in ("CV_Eduardo_Mendoza_AIEngineer_ES.pdf", "CV_Eduardo_Mendoza_AIEngineer_EN.pdf"):
+        url = f"https://portafolio-psi-five-95.vercel.app/cv/{pdf}"
+        assert url in readme, f"CV link missing: {url}"
+
+    # resumen EN plegable
+    assert "<details>" in readme and "<summary>" in readme and "</details>" in readme
+    assert "Systems Engineer (graduated 2026)" in readme
