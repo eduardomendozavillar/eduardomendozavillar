@@ -1,7 +1,7 @@
 # README Horizonte de eventos — implementar el artboard 01 en el stack real
 
 Objetivo: implementar `design/readme-cosmos/01-horizonte-de-eventos.html` en `profile-readme` (README + `scripts/render_cards.py` → SVG en `cards/`).
-Rama: `feat/readme-horizonte-eventos` · Entrega: `ask-on-risk` (sin push ni PR; forecast ~850 líneas autoradas sobre 400: registrar corte de slice al publicar) · Runner: `python3 -m pytest -q` (suite ~1 s).
+Rama: `feat/readme-horizonte-eventos` · Entrega: `ask-on-risk` (sin push ni PR; forecast ~950 líneas autoradas sobre 400: registrar corte de slice al publicar) · Runner: `python3 -m pytest -q` (suite ~2.5 s).
 
 ## Specs
 
@@ -17,11 +17,14 @@ S5 (mapeo al README real): `cards/header.svg` = hero con escena; `tile-1..3.svg`
 
 S6 (calidad): tests actualizados y en verde (`python3 -m pytest -q`), SVG bien formado, sin recursos externos, sin texto desbordado dentro de las tarjetas; evidencia visual del preview estático y animado.
 
+S7 (selección del usuario en la tabla `readme-campo-profundo-cv`, v2, 2026-12-24): sumar al README los 7 bloques marcados — `indice-md`: "Índice 01–07 en Markdown con links y estado"; `senales`: "Bloque de señales con números"; `ahora`: "«Ahora mismo» (posicionamiento)"; `trayectoria`: "Trayectoria corta (formación + experiencia)"; `cv-idiomas`: "CV ES/EN + idiomas"; `tags`: "Chips de estado por sistema"; `en`: "Resumen EN plegable" — como texto Markdown real (indexable y copiable; el texto dentro de SVG no lo es). CV ES/EN: PDFs públicos del portafolio (`https://portafolio-psi-five-95.vercel.app/cv/CV_Eduardo_Mendoza_AIEngineer_ES.pdf` y `..._EN.pdf`, verificados HTTP 200).
+
 ## Tasks
 
 T1 S1,S6 — ODD: rama + documento + mirror + todo. Ruta: parent. Estado: done.
 T2 S2,S3,S4,S5,S6 — Tests primero (RED) y luego datos + renderizador + README + preview. Ruta: gentle-ai-worker (edita `scripts/render_cards.py`, `data/profile.json`, `tests/test_render.py`, `README.md`, `cards/*.svg`, `preview.html`; no commitea). Estado: done (commit `bc5d748`; README en el commit de docs).
 T3 S1,S4,S6 — Verificación del parent: pytest, render STATIC/animado, capturas desktop, commits por unidad de trabajo, mirror y handoff `implemented` con `previewUrl`. Ruta: parent. Estado: done.
+T4 S7 — Tests primero (RED) y luego bloques Markdown de CV en README (índice 01–07 con estados, señales con números, «Ahora mismo», trayectoria, CV ES/EN + idiomas, resumen EN plegable) + preview actualizado. Ruta: parent. Estado: done (commit `fbef832`).
 
 ## Log
 
@@ -40,3 +43,7 @@ L6 (commits y handoff): README + este documento commiteados en `7c39ead`; árbol
 L7 (RDD nativo, 2026-12-23): `gentle-ai review mode status` → on (global). `gentle_review` assess de `9375cf9..7c39ead` (`committedOnly`) → risk medium / nativeRisk high (`process_boundary` en `scripts/render_cards.py`), `reviewDue: true`. `gentle_review_run` (lentes: reliability, readability) → `blocked` en preflight: `lens_context_budget_exceeded` (la evidencia del candidato excede el presupuesto de contexto nativo; `mutation_performed: false`, `mutation_outcome: none`, linaje `review-c32be3e7510f7e89` sin autoridad creada, `automatic_retry: false`, `native_next_action: stop`). Continuación ofrecida por el proveedor: revisar como candidatos más pequeños en commits encadenados que entren en el presupuesto; no se reintenta este candidato ni se reescribe el historial local. No bloquea la implementación local; push/PR siguen sin autorizarse y son decisión del usuario.
 
 L8 (estado final): verificación observada — `python3 -m pytest -q` 18/18; preview con 12/12 imágenes cargando, sin errores de consola; commits `bc5d748` (feat) y `7c39ead` (docs); handoff `implemented` en Gentle Design. Pendiente de decisión del usuario: publicar (push/PR; si RDD lo exige, review nativo por candidatos más chicos) y qué ideas de "Campo profundo" sumar al README para el CV.
+
+L9 (decisión del usuario, 2026-12-24): en la tabla `readme-campo-profundo-cv` (v2) seleccionó las 7 filas `indice-md, senales, ahora, trayectoria, cv-idiomas, tags, en`; se agregan todas al README como bloques Markdown reales (texto indexable y copiable, compatible con ATS), manteniendo las tarjetas SVG como evidencia visual. Los PDFs de CV enlazados son los públicos del portafolio desplegado, verificados con HTTP 200.
+
+L10 (T4, parent, 2026-12-24): test `test_readme_cv_blocks` agregado primero → RED (1 failed / 18 passed); luego README con los 7 bloques Markdown (Ahora mismo, Señales, tabla Sistemas 01–07 con estados y links, Trayectoria con formación/experiencia/idiomas, CV PDFs ES/EN, resumen EN en `<details>`) → GREEN 19 passed (3.27 s). Preview local actualizado y verificado en el navegador de la app (bloques Markdown + tarjetas). Commit de la unidad: `fbef832` (README.md + tests/test_render.py).
