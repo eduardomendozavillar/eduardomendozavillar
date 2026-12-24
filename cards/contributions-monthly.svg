@@ -70,7 +70,7 @@ text{font-family:'Manrope',ui-sans-serif,system-ui,sans-serif;fill:#f5f0ea}
 </g>
 <rect x="1.5" y="1.5" width="877" height="297" rx="18" fill="none" stroke="#22232b" stroke-width="1"/>
 <text class="dsp an-rise" x="48" y="50" font-size="23" fill="#f5f0ea">CONTRIBUCIONES · ÚLTIMOS 12 MESES</text>
-<text class="an-rise mu" style="animation-delay:70ms" x="48" y="74" font-size="12.5" fill="#b9b1a7">188 contribuciones en el último año</text>
+<text class="an-rise mu" style="animation-delay:70ms" x="48" y="74" font-size="12.5" fill="#b9b1a7">256 contribuciones en el último año</text>
 <rect class="an-grow" style="animation-delay:320ms" x="65.6667" y="187" width="30" height="3" rx="3" fill="#6b3a38"/>
 <text class="mono an-pop mu" style="animation-delay:520ms" x="80.6667" y="208" font-size="10" text-anchor="middle" fill="#9a9388">ene</text>
 <rect class="an-grow" style="animation-delay:365ms" x="131" y="187" width="30" height="3" rx="3" fill="#6b3a38"/>
@@ -85,42 +85,44 @@ text{font-family:'Manrope',ui-sans-serif,system-ui,sans-serif;fill:#f5f0ea}
 <text class="mono an-pop mu" style="animation-delay:745ms" x="407.333" y="208" font-size="10" text-anchor="middle" fill="#9a9388">jun</text>
 <rect class="an-grow" style="animation-delay:590ms" x="457.667" y="187" width="30" height="3" rx="3" fill="#6b3a38"/>
 <text class="mono an-pop mu" style="animation-delay:790ms" x="472.667" y="208" font-size="10" text-anchor="middle" fill="#9a9388">jul</text>
-<rect class="an-grow" style="animation-delay:635ms" x="523" y="146.359" width="30" height="43.641" rx="3" fill="#6b3a38"/>
+<rect class="an-grow" style="animation-delay:635ms" x="523" y="154.907" width="30" height="35.0928" rx="3" fill="#6b3a38"/>
 <text class="mono an-pop mu" style="animation-delay:835ms" x="538" y="208" font-size="10" text-anchor="middle" fill="#9a9388">ago</text>
-<rect class="an-grow" style="animation-delay:680ms" x="588.333" y="181.744" width="30" height="8.25641" rx="3" fill="#6b3a38"/>
+<rect class="an-grow" style="animation-delay:680ms" x="588.333" y="183.361" width="30" height="6.63918" rx="3" fill="#6b3a38"/>
 <text class="mono an-pop mu" style="animation-delay:880ms" x="603.333" y="208" font-size="10" text-anchor="middle" fill="#9a9388">sep</text>
-<rect class="an-grow" style="animation-delay:725ms" x="653.667" y="146.359" width="30" height="43.641" rx="3" fill="#6b3a38"/>
+<rect class="an-grow" style="animation-delay:725ms" x="653.667" y="154.907" width="30" height="35.0928" rx="3" fill="#6b3a38"/>
 <text class="mono an-pop mu" style="animation-delay:925ms" x="668.667" y="208" font-size="10" text-anchor="middle" fill="#9a9388">oct</text>
-<rect class="an-grow" style="animation-delay:770ms" x="719" y="98" width="30" height="92" rx="3" fill="#ed6a5b"/>
+<rect class="an-grow" style="animation-delay:770ms" x="719" y="116.021" width="30" height="73.9794" rx="3" fill="#6b3a38"/>
 <text class="mono an-pop mu" style="animation-delay:970ms" x="734" y="208" font-size="10" text-anchor="middle" fill="#9a9388">nov</text>
-<g class="an-pop" style="animation-delay:1150ms"><text class="mono" x="734" y="90" font-size="12" text-anchor="middle" fill="#ed6a5b">78</text></g>
-<rect class="an-grow" style="animation-delay:815ms" x="784.333" y="155.795" width="30" height="34.2051" rx="3" fill="#6b3a38"/>
+<rect class="an-grow" style="animation-delay:815ms" x="784.333" y="98" width="30" height="92" rx="3" fill="#ed6a5b"/>
 <text class="mono an-pop mu" style="animation-delay:1015ms" x="799.333" y="208" font-size="10" text-anchor="middle" fill="#9a9388">dic</text>
+<g class="an-pop" style="animation-delay:1195ms"><text class="mono" x="799.333" y="90" font-size="12" text-anchor="middle" fill="#ed6a5b">97</text></g>
 <line x1="48" y1="190" x2="832" y2="190" stroke="#22232b" stroke-width="1"/>
-<g class="an-rise" style="animation-delay:780ms"><rect x="48" y="240" width="242" height="44" rx="10" fill="#0d0d13" stroke="#22232b" stroke-width="1"/><text x="62" y="258" font-size="11" fill="#9a9388">Racha actual</text><text x="62" y="274" class="mono" font-size="13" fill="#f5f0ea">2 días</text>
+<g class="an-rise" style="animation-delay:780ms"><rect x="48" y="240" width="242" height="44" rx="10" fill="#0d0d13" stroke="#22232b" stroke-width="1"/><text x="62" y="258" font-size="11" fill="#9a9388">Racha actual</text><text x="62" y="274" class="mono" font-size="13" fill="#f5f0ea">4 días</text>
 <text class="cf mono" style="display:none" x="62" y="274"  font-size="13" fill="#f5f0ea">0 días<set attributeName="display" to="inline" begin="0.85s" dur="0.05s" fill="remove"/></text>
-<text class="cf mono" style="display:none" x="62" y="274"  font-size="13" fill="#f5f0ea">0 días<set attributeName="display" to="inline" begin="0.90s" dur="0.05s" fill="remove"/></text>
-<text class="cf mono" style="display:none" x="62" y="274"  font-size="13" fill="#f5f0ea">0 días<set attributeName="display" to="inline" begin="0.95s" dur="0.05s" fill="remove"/></text>
+<text class="cf mono" style="display:none" x="62" y="274"  font-size="13" fill="#f5f0ea">1 días<set attributeName="display" to="inline" begin="0.90s" dur="0.05s" fill="remove"/></text>
+<text class="cf mono" style="display:none" x="62" y="274"  font-size="13" fill="#f5f0ea">1 días<set attributeName="display" to="inline" begin="0.95s" dur="0.05s" fill="remove"/></text>
 <text class="cf mono" style="display:none" x="62" y="274"  font-size="13" fill="#f5f0ea">1 días<set attributeName="display" to="inline" begin="1.00s" dur="0.05s" fill="remove"/></text>
 <text class="cf mono" style="display:none" x="62" y="274"  font-size="13" fill="#f5f0ea">1 días<set attributeName="display" to="inline" begin="1.05s" dur="0.05s" fill="remove"/></text>
-<text class="cf mono" style="display:none" x="62" y="274"  font-size="13" fill="#f5f0ea">1 días<set attributeName="display" to="inline" begin="1.10s" dur="0.05s" fill="remove"/></text>
-<text class="cf mono" style="display:none" x="62" y="274"  font-size="13" fill="#f5f0ea">1 días<set attributeName="display" to="inline" begin="1.15s" dur="0.05s" fill="remove"/></text>
-<text class="cf mono" style="display:none" x="62" y="274"  font-size="13" fill="#f5f0ea">1 días<set attributeName="display" to="inline" begin="1.20s" dur="0.05s" fill="remove"/></text>
-<text class="cf mono" style="display:none" x="62" y="274"  font-size="13" fill="#f5f0ea">1 días<set attributeName="display" to="inline" begin="1.25s" dur="0.05s" fill="remove"/></text>
-<text class="cf mono" style="display:none" x="62" y="274"  font-size="13" fill="#f5f0ea">1 días<set attributeName="display" to="inline" begin="1.30s" dur="0.05s" fill="remove"/></text></g>
-<g class="an-rise" style="animation-delay:910ms"><rect x="306" y="240" width="242" height="44" rx="10" fill="#0d0d13" stroke="#22232b" stroke-width="1"/><text x="320" y="258" font-size="11" fill="#9a9388">Días activos</text><text x="320" y="274" class="mono" font-size="13" fill="#f5f0ea">29 días</text>
+<text class="cf mono" style="display:none" x="62" y="274"  font-size="13" fill="#f5f0ea">2 días<set attributeName="display" to="inline" begin="1.10s" dur="0.05s" fill="remove"/></text>
+<text class="cf mono" style="display:none" x="62" y="274"  font-size="13" fill="#f5f0ea">2 días<set attributeName="display" to="inline" begin="1.15s" dur="0.05s" fill="remove"/></text>
+<text class="cf mono" style="display:none" x="62" y="274"  font-size="13" fill="#f5f0ea">2 días<set attributeName="display" to="inline" begin="1.20s" dur="0.05s" fill="remove"/></text>
+<text class="cf mono" style="display:none" x="62" y="274"  font-size="13" fill="#f5f0ea">3 días<set attributeName="display" to="inline" begin="1.25s" dur="0.05s" fill="remove"/></text>
+<text class="cf mono" style="display:none" x="62" y="274"  font-size="13" fill="#f5f0ea">3 días<set attributeName="display" to="inline" begin="1.30s" dur="0.05s" fill="remove"/></text>
+<text class="cf mono" style="display:none" x="62" y="274"  font-size="13" fill="#f5f0ea">3 días<set attributeName="display" to="inline" begin="1.35s" dur="0.05s" fill="remove"/></text>
+<text class="cf mono" style="display:none" x="62" y="274"  font-size="13" fill="#f5f0ea">3 días<set attributeName="display" to="inline" begin="1.40s" dur="0.05s" fill="remove"/></text></g>
+<g class="an-rise" style="animation-delay:910ms"><rect x="306" y="240" width="242" height="44" rx="10" fill="#0d0d13" stroke="#22232b" stroke-width="1"/><text x="320" y="258" font-size="11" fill="#9a9388">Días activos</text><text x="320" y="274" class="mono" font-size="13" fill="#f5f0ea">31 días</text>
 <text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">2 días<set attributeName="display" to="inline" begin="0.95s" dur="0.05s" fill="remove"/></text>
 <text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">4 días<set attributeName="display" to="inline" begin="1.00s" dur="0.05s" fill="remove"/></text>
-<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">6 días<set attributeName="display" to="inline" begin="1.05s" dur="0.05s" fill="remove"/></text>
-<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">8 días<set attributeName="display" to="inline" begin="1.10s" dur="0.05s" fill="remove"/></text>
-<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">10 días<set attributeName="display" to="inline" begin="1.15s" dur="0.05s" fill="remove"/></text>
-<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">12 días<set attributeName="display" to="inline" begin="1.20s" dur="0.05s" fill="remove"/></text>
-<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">14 días<set attributeName="display" to="inline" begin="1.25s" dur="0.05s" fill="remove"/></text>
-<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">17 días<set attributeName="display" to="inline" begin="1.30s" dur="0.05s" fill="remove"/></text>
-<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">19 días<set attributeName="display" to="inline" begin="1.35s" dur="0.05s" fill="remove"/></text>
-<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">21 días<set attributeName="display" to="inline" begin="1.40s" dur="0.05s" fill="remove"/></text>
-<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">23 días<set attributeName="display" to="inline" begin="1.45s" dur="0.05s" fill="remove"/></text>
-<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">25 días<set attributeName="display" to="inline" begin="1.50s" dur="0.05s" fill="remove"/></text>
-<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">27 días<set attributeName="display" to="inline" begin="1.55s" dur="0.05s" fill="remove"/></text></g>
+<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">7 días<set attributeName="display" to="inline" begin="1.05s" dur="0.05s" fill="remove"/></text>
+<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">9 días<set attributeName="display" to="inline" begin="1.10s" dur="0.05s" fill="remove"/></text>
+<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">11 días<set attributeName="display" to="inline" begin="1.15s" dur="0.05s" fill="remove"/></text>
+<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">13 días<set attributeName="display" to="inline" begin="1.20s" dur="0.05s" fill="remove"/></text>
+<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">16 días<set attributeName="display" to="inline" begin="1.25s" dur="0.05s" fill="remove"/></text>
+<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">18 días<set attributeName="display" to="inline" begin="1.30s" dur="0.05s" fill="remove"/></text>
+<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">20 días<set attributeName="display" to="inline" begin="1.35s" dur="0.05s" fill="remove"/></text>
+<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">22 días<set attributeName="display" to="inline" begin="1.40s" dur="0.05s" fill="remove"/></text>
+<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">24 días<set attributeName="display" to="inline" begin="1.45s" dur="0.05s" fill="remove"/></text>
+<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">27 días<set attributeName="display" to="inline" begin="1.50s" dur="0.05s" fill="remove"/></text>
+<text class="cf mono" style="display:none" x="320" y="274"  font-size="13" fill="#f5f0ea">29 días<set attributeName="display" to="inline" begin="1.55s" dur="0.05s" fill="remove"/></text></g>
 <g class="an-rise" style="animation-delay:1040ms"><rect x="564" y="240" width="242" height="44" rx="10" fill="#0d0d13" stroke="#22232b" stroke-width="1"/><text x="578" y="258" font-size="11" fill="#9a9388">Día más activo</text><text class="mono" x="578" y="274" font-size="13" fill="#f5f0ea">20 nov · 41</text></g>
 </svg>
